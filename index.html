@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Hadiqa's Crochet — Little Stitches, Endless Love.</title>
+<meta name="description" content="Handmade crochet bouquets, teddy bears, bags and custom gifts, lovingly crafted by Hadiqa.">
+<meta name="theme-color" content="#F6DCE5">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Playfair+Display:wght@500;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<script>document.documentElement.className='js'</script>
+<link rel="stylesheet" href="./style.css">
+<script src="./script.js" defer></script>
+</head>
+<body>
+<header class="hdr"><div class="wrap bar">
+<a href="#home" class="logo" aria-label="Hadiqa's Crochet, home"><span class="lg" aria-hidden="true">✿</span><span>Hadiqa's <em>Crochet</em></span></a>
+<nav id="nav" aria-label="Main"><a href="#home">Home</a><a href="#shop">Shop</a><a href="#collections">Collections</a><a href="#about">About Hadiqa</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a></nav>
+<div class="icons">
+<button class="ib" id="bSearch" aria-label="Search products">🔍</button>
+<button class="ib" data-a="ow" aria-label="Open wishlist">🤍<b id="wN" hidden>0</b></button>
+<button class="ib" data-a="oc" aria-label="Open cart">🛍️<b id="cN" hidden>0</b></button>
+<button class="ib" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="nav">☰</button>
+</div></div></header>
+
+<main>
+<section id="home" class="hero">
+<span class="fx" style="--x:6%;--y:14%;--d:0s" aria-hidden="true">✿</span><span class="fx" style="--x:90%;--y:10%;--d:-2s" aria-hidden="true">❀</span><span class="fx" style="--x:46%;--y:88%;--d:-4s" aria-hidden="true">✿</span><span class="fx" style="--x:93%;--y:70%;--d:-1s" aria-hidden="true">❁</span>
+<div class="wrap hg">
+<div><p class="eyebrow">Handcrafted by Hadiqa, Made to Make You Smile.</p>
+<h1>Little Stitches, <em>Endless Love.</em></h1>
+<p>Discover beautiful handmade crochet creations, lovingly crafted by Hadiqa. From adorable teddy bears to dreamy flower bouquets, every stitch tells a story.</p>
+<div class="btns"><a class="btn" href="#shop">Explore Collection</a><a class="btn ghost" href="#custom">Order Your Custom Creation</a></div></div>
+<div class="heroimg" id="heroArt"></div>
+</div></section>
+
+<section id="collections" class="sec"><div class="wrap">
+<div class="sh"><h2>Shop by Collection</h2><p>Pick a category to see what Hadiqa has made.</p></div>
+<div class="cats" id="cats"></div></div></section>
+
+<section id="shop" class="sec alt"><div class="wrap">
+<div class="sh"><h2>The Crochet Boutique</h2><p class="note">Demonstration products and prices. Artwork is placeholder until Hadiqa's real photos and prices are added.</p></div>
+<div class="tools">
+<input id="q" type="search" placeholder="Search by product name" aria-label="Search products">
+<select id="sort" aria-label="Sort products"><option value="">Sort: Featured</option><option value="lo">Price: low to high</option><option value="hi">Price: high to low</option></select>
+<button class="btn ghost" id="reset" type="button">Reset filters</button></div>
+<div class="chips" id="chips" role="group" aria-label="Filter by category"></div>
+<div class="grid" id="grid" aria-live="polite"></div>
+<div class="empty" id="empty" hidden><div class="big">🧶</div><h3>No creations match that search</h3><p>Try another name, or reset the filters.</p></div>
+</div></section>
+
+<section id="about" class="sec"><div class="wrap ab">
+<div class="abp" id="aboutArt"><p>Placeholder image. Hadiqa's own photograph will go here.</p></div>
+<div><h2>Meet Hadiqa — The Hands Behind Every Stitch</h2><br>
+<p>Welcome to Hadiqa's Crochet, a little creative space where every creation is made with patience, creativity, and love. Hadiqa believes that handmade gifts carry a special feeling that ordinary gifts cannot replace.</p><br>
+<a class="btn" href="#shop">Explore the Collection</a></div></div></section>
+
+<section id="custom" class="sec alt"><div class="wrap">
+<div class="sh"><h2>Request a Custom Creation</h2><p>Tell Hadiqa your idea. She'll reply on WhatsApp to confirm details and price. Nothing is confirmed until she does.</p></div>
+<form class="fm" id="cf" novalidate>
+<label>Your name<input name="name" autocomplete="name" required><span class="err"></span></label>
+<label>WhatsApp number<input name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="03XX XXXXXXX" required><span class="err"></span></label>
+<label>Product type<select name="type" id="ptype" required></select><span class="err"></span></label>
+<label>Preferred color<input name="color" placeholder="e.g. pastel pink and ivory"></label>
+<label>Size<select name="size"><option>Small</option><option>Medium</option><option>Large</option><option>Not sure yet</option></select></label>
+<label>Quantity<input name="qty" type="number" min="1" max="100" value="1" inputmode="numeric" required><span class="err"></span></label>
+<label class="full">Budget (PKR)<input name="budget" type="number" min="0" inputmode="numeric" placeholder="Optional"></label>
+<label class="full">Additional instructions<textarea name="notes" placeholder="Names, occasion, reference ideas…"></textarea></label>
+<button class="btn full" type="submit">Send Custom Order on WhatsApp</button>
+</form></div></section>
+
+<section id="reviews" class="sec"><div class="wrap">
+<div class="sh"><h2>Kind Words</h2><p class="note">Demonstration testimonials for layout only. They are not real customer reviews.</p></div>
+<div class="tg" id="tg"></div></div></section>
+
+<section id="gallery" class="sec alt"><div class="wrap">
+<div class="sh"><h2>Gallery</h2><p class="note">Sample artwork. Hadiqa's real photos will replace these.</p></div>
+<div class="gg" id="gg"></div>
+<p style="text-align:center;margin-top:1.5rem"><a class="btn ghost ig" href="#">Follow on Instagram</a></p></div></section>
+
+<section id="faq" class="sec"><div class="wrap" style="max-width:780px">
+<div class="sh"><h2>Questions, Answered</h2></div><div id="faqs"></div></div></section>
+
+<section id="contact" class="sec alt"><div class="wrap">
+<div class="cbox"><h2>Hadiqa's Crochet</h2><p class="eyebrow">Created with love by Hadiqa.</p>
+<p>WhatsApp: <a href="tel:+923178900455">0317 8900455</a></p>
+<div class="btns" style="justify-content:center"><a class="btn" href="https://wa.me/923178900455?text=Hello%20Hadiqa%27s%20Crochet!" target="_blank" rel="noopener">Chat on WhatsApp</a><a class="btn ghost ig" href="#">Instagram</a></div></div></div></section>
+</main>
+
+<footer class="ft"><div class="wrap fg">
+<div><a href="#home" class="logo"><span class="lg" aria-hidden="true">✿</span><span>Hadiqa's <em>Crochet</em></span></a><p>Little Stitches, Endless Love.</p></div>
+<div><h3>Explore</h3><a href="#home">Home</a><a href="#shop">Shop</a><a href="#about">About Hadiqa</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a></div>
+<div><h3>Categories</h3><div id="fcats"></div></div>
+<div><h3>Say hello</h3><a href="https://wa.me/923178900455" target="_blank" rel="noopener">WhatsApp 0317 8900455</a><a class="ig" href="#">Instagram</a></div>
+</div><p class="cp">© <span id="yr"></span> Hadiqa's Crochet. Handcrafted by Hadiqa.</p></footer>
+
+<a class="fab" href="https://wa.me/923178900455?text=Hello%20Hadiqa%27s%20Crochet!" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">💬</a>
+<div id="ov"></div>
+<aside class="panel side" id="cart" aria-hidden="true" aria-label="Shopping cart">
+<div class="phd"><h2>Your Cart</h2><button class="x" data-a="cl" aria-label="Close cart">✕</button></div>
+<div class="pbody" id="cBody"></div>
+<div class="pft" id="cFt"><div class="tot"><span>Subtotal</span><b id="cTot"></b></div><button class="btn" data-a="co">Checkout on WhatsApp</button><small>Demonstration prices. Hadiqa confirms every order. Cart and wishlist are saved in this browser only and don't sync between devices.</small></div></aside>
+<aside class="panel side" id="wish" aria-hidden="true" aria-label="Wishlist">
+<div class="phd"><h2>Wishlist</h2><button class="x" data-a="cl" aria-label="Close wishlist">✕</button></div>
+<div class="pbody" id="wBody"></div></aside>
+<div class="panel mid" id="qv" role="dialog" aria-modal="true" aria-label="Quick view" aria-hidden="true">
+<button class="x" data-a="cl" aria-label="Close quick view">✕</button><div class="qvb" id="qvB"></div></div>
+<div id="toast" role="status"></div>
+</body>
+</html>
